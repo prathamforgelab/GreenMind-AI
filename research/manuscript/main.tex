@@ -20,10 +20,10 @@
 
 \title{Evidence Boundaries in a Multi-Cloud Cost and Carbon Forecasting Prototype: A Reproducibility and Trace-Evaluation Case Study}
 
-\author{Dr. Vipin Kumar Jaiswal\thanks{Corresponding author.} \qquad Sunil Vishwakarma \qquad Pratham Gupta \\[0.4em]
+\author{Vipin Kumar Jaiswal\thanks{Corresponding author.} \qquad Sunil Kumar Vishwakarma \qquad Pratham Gupta \\[0.4em]
 Rahul Jaiswal \qquad Raunit Bakshi\\[0.4em]
 \small Department of Computer Science and Engineering (Artificial Intelligence),\\
-Pranveer Singh Institute of Technology (PSIT), Kanpur, Uttar Pradesh, India}
+Pranveer Singh Institute of Technology, Kanpur, Uttar Pradesh, India}
 \date{}
 
 \maketitle
@@ -47,6 +47,8 @@ The paper's contributions are: (1) a source-level, timestamp-based audit of the 
 \section{Background and Related Work}
 
 Carbon-aware computing and workload shifting are established topics. Radovanovi\'c et al. describe a deployed datacenter carbon-intelligent compute-management system using demand forecasts and risk-aware optimization~\cite{radovanovic2023}. Sukprasert et al. quantify limits on temporal and spatial workload shifting across regions and workload classes, showing why feasible workload slack and resource constraints must be represented rather than assumed~\cite{sukprasert2024}. Piontek et al. study carbon-emission-aware scheduling for Kubernetes jobs~\cite{piontek2024}. GreenMind-AI's static intensity curves and threshold recommendations are not, by themselves, a novel carbon-aware scheduler relative to this work.
+
+Multi-cloud research also examines IoT service provisioning, energy-aware resource allocation, and virtual-machine placement as distinct resource-management problems~\cite{atre2026provisioning,atre2025energy,jaiswal2026placement}. Cloud orchestration work considers coordination of workloads, resources, services, and service-level requirements~\cite{tiwari2022orchestration}. These studies provide context for the prototype's operational setting; the present case study evaluates forecast consistency and bounded trace accuracy rather than reproducing or comparing their placement algorithms.
 
 Cloud workload forecasting has also studied probabilistic predictions and transfer learning across traces~\cite{rossi2025}. A point estimate from one model on one generated series cannot support comparative or uncertainty-calibration claims. Carbon accounting has separate observability limitations: cloud customers may lack granular facility energy, PUE, and embodied-emissions data~\cite{mytton2020}. Computational-footprint methods such as Green Algorithms make assumptions about power, duration, location, and infrastructure explicit~\cite{lannelongue2021}. Our case study follows the same evidence distinction: the system's carbon quantity is described as an estimate derived from assumed power and a static intensity curve.
 
@@ -234,7 +236,7 @@ The synthetic results depend on the project's generated assumptions. The Azure t
 We audited the evidence path of an open-source multi-cloud cost and carbon prototype and identified timestamp, baseline, horizon, unit, and uncertainty-display inconsistencies. We implemented a purged chronological split, horizon-aligned baselines, hourly carbon-proxy semantics, artifact-version checks, and explicit uncertainty labels. The corrected models had lower mean MAE than three aligned baselines on five synthetic targets across ten generator seeds. On one public Azure trace, gradient boosting also reduced MAE relative to persistence for one-hour VM request-arrival counts on a single held-out segment. This narrow external result does not validate utilization, cost, carbon, cross-cloud transfer, or recommendations. Appropriate billing, energy, and operational evidence remain necessary for those claims.
 
 \section*{Data and Code Availability}
-Synthetic result artifacts are included under \texttt{research/manuscript/artifacts/}; the Azure evaluation code, metrics, predictions, and manifest are under \texttt{research/realworld/azure\_packing/}. The Azure Trace for Packing 2020 archive is not redistributed; it is available from the official release under CC BY 4.0 and is downloaded with a SHA-256 check. The corrective code revision is committed on the local branch \texttt{pratham/research-reproducibility}, which is not publicly available at the time of this draft; no immutable public archive or DOI has yet been created. Before submission, the authors should publish the reviewed code and artifacts and replace this status with stable links. No billing, measured energy, or emissions dataset was used.
+Synthetic result artifacts are included under \texttt{research/manuscript/artifacts/}; the Azure evaluation code, metrics, predictions, and manifest are under \texttt{research/realworld/azure\_packing/}. The Azure Trace for Packing 2020 archive is not redistributed; it is available from the official release under CC BY 4.0 and is downloaded with a SHA-256 check. The corrective code revision and artifacts are available on the public repository branch \href{https://github.com/prathamforgelab/GreenMind-AI/tree/pratham/research-reproducibility}{\texttt{pratham/research-reproducibility}}. Because the branch is mutable and no immutable archive or DOI has yet been created, the authors should cite a commit-pinned release or archived DOI in the submitted version. No billing, measured energy, or emissions dataset was used.
 
 \section*{Generative AI Disclosure}
 An AI assistant supported source-code analysis, implementation of the changes described in this draft, and manuscript drafting. The human authors must independently verify the implementation, experimental results, bibliographic details, and all claims before submission. This disclosure must be checked against the selected venue's current policy.

@@ -17,6 +17,7 @@
 - Removed unused shell assignments from the reproduction listing.
 - Made the data/code statement explicit that the corrective branch is local and unpublished, and that there is no public immutable archive or DOI yet.
 - Kept the generative-AI disclosure accurate. It must be reviewed against the selected venue's policy; concealing assistance by deleting a truthful statement is not an acceptable edit.
+- Updated the author names and affiliation wording as requested, verified four directly relevant cloud provisioning, resource allocation, VM placement, and orchestration references, and left out the supplied 6G overview and optical-network digital-twin paper because they do not closely support this study. Retained the existing trace and forecast-evaluation references because no target venue or reference/page limit has been selected.
 - Rebuilt the PDF and Word versions from the same manuscript source after those changes.
 
 ## Submission blockers and author confirmations

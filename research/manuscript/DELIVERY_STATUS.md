@@ -4,7 +4,7 @@
 
 **Title:** Evidence Boundaries in a Multi-Cloud Cost and Carbon Forecasting Prototype: A Reproducibility and Trace-Evaluation Case Study
 
-The manuscript is a general article-style draft, not yet formatted for a selected journal or conference. It reflects the previously provided author order: Dr. Vipin Kumar Jaiswal (corresponding author), Sunil Vishwakarma, Pratham Gupta, Rahul Jaiswal, and Raunit Bakshi. Venue-specific formatting, anonymization, and disclosure requirements remain to be checked.
+The manuscript is a general article-style draft, not yet formatted for a selected journal or conference. The author order is Vipin Kumar Jaiswal (corresponding author), Sunil Kumar Vishwakarma, Pratham Gupta, Rahul Jaiswal, and Raunit Bakshi. Venue-specific formatting, anonymization, and disclosure requirements remain to be checked.
 
 ## Evidence completed
 

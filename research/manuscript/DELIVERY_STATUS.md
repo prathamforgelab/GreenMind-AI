@@ -6,6 +6,8 @@
 
 The manuscript is a general article-style draft, not yet formatted for a selected journal or conference. The author order is Vipin Kumar Jaiswal (corresponding author), Sunil Kumar Vishwakarma, Pratham Gupta, Rahul Jaiswal, and Raunit Bakshi. Venue-specific formatting, anonymization, and disclosure requirements remain to be checked.
 
+The institutional affiliation is omitted at the authors' request. Confirm the authors' approved affiliation details before submission if the journal requires them.
+
 ## Evidence completed
 
 - Synthetic seed-42 evaluation: 4,600 training rows, 1,152 test rows, and four purged forecast origins.

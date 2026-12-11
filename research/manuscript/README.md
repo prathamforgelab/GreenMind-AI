@@ -1,6 +1,6 @@
 # GreenMind-AI manuscript package
 
-This is a general article-style reproducibility case study; it is not formatted for a selected journal or conference. The current author order is Vipin Kumar Jaiswal (corresponding author), Sunil Kumar Vishwakarma, Pratham Gupta, Rahul Jaiswal, and Raunit Bakshi. Affiliation: Department of Computer Science and Engineering (Artificial Intelligence), Pranveer Singh Institute of Technology, Kanpur, India. The corresponding author and all coauthors should confirm these details before submission.
+This is a general article-style reproducibility case study; it is not formatted for a selected journal or conference. The current author order is Vipin Kumar Jaiswal (corresponding author), Sunil Kumar Vishwakarma, Pratham Gupta, Rahul Jaiswal, and Raunit Bakshi. The institutional affiliation is omitted at the authors' request and must be confirmed before submission if the selected journal requires it.
 
 An editable Word copy is included at the manuscript root. Its 17 numbered references follow the citation order in the LaTeX source.
 

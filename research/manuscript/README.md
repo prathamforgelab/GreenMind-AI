@@ -1,0 +1,7 @@
+# GreenMind-AI manuscript package
+
+This is a general article-style reproducibility case study; it is not formatted for a selected journal or conference. The current author order follows the authors' previously provided instruction: Dr. Vipin Kumar Jaiswal (corresponding author), Sunil Vishwakarma, Pratham Gupta, Rahul Jaiswal, and Raunit Bakshi. Affiliation: Department of Computer Science and Engineering (Artificial Intelligence), Pranveer Singh Institute of Technology, Kanpur, India.
+
+The paper reports two distinct evidence tracks: a corrected five-target synthetic evaluation and one public Azure VM request-arrival evaluation. The Azure trace does not provide measured utilization, billing, energy, emissions, or a geographic region; it does not validate GreenMind-AI's original five forecast heads or multi-cloud cost/carbon claims. See [EXPERIMENT_PROTOCOL.md](EXPERIMENT_PROTOCOL.md), [DELIVERY_STATUS.md](DELIVERY_STATUS.md), and `../realworld/azure_packing/` for methods and artifacts.
+
+Build the PDF from this directory with `tectonic -o build main.tex`. The source uses `references.bib`; venue-specific formatting, author verification, and the venue's AI-disclosure policy remain to be checked before submission.

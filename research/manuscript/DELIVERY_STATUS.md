@@ -15,16 +15,16 @@ The manuscript is a general article-style draft, not yet formatted for a selecte
 - The Azure trace does not supply measured utilization, billing, energy, emissions, or a geographic region. The external result does not validate the five original GreenMind-AI target heads or multi-cloud cost/carbon claims.
 - Focused backend checks: `tests/test_ml.py` and `tests/test_copilot.py`, 14 passed.
 - Frontend production build: passed. Vite reported a large-bundle advisory; `npm ci` also reported six dependency advisories. An automatic audit remediation attempt could not reach the registry advisory endpoint; no major dependency upgrades were applied.
-- Manuscript PDF built with Tectonic and visually inspected (10 pages); editable Word copy rendered and visually inspected (8 pages).
+- Manuscript PDF built with Tectonic and visually inspected (11 pages); editable Word copy rendered and visually inspected (8 pages).
 
 ## Limits and remaining author review
 
 - The complete backend test suite, live cloud APIs/actions, billing reconciliation, energy measurement, user study, and recommendation outcomes were not evaluated.
 - The Azure test uses one contiguous holdout from one logical zone; it does not establish cross-workload or cross-region generalization, and no significance test is claimed.
-- The corrective branch is committed locally as `pratham/research-reproducibility`. A push was attempted, but this environment has no GitHub HTTPS credentials; the remote branch is not published. Authenticate GitHub and push the local revision before submission, then archive its immutable code/artifact revision.
+- The corrective branch is published on [GitHub](https://github.com/prathamforgelab/GreenMind-AI/tree/pratham/research-reproducibility). It is mutable; archive or tag the exact reviewed commit and cite that pinned revision before submission.
 - All authors should verify author order, affiliations, citations, implementation, results, and claims. Select a venue and apply its formatting, anonymity, ethics, and AI-disclosure policy.
 - The corresponding author's institutional email is not in the manuscript. Confirm the correct address, author-contribution statement, funding, competing interests, ethics/consent status, and acknowledgments with the authors; do not infer or invent these declarations.
-- The manuscript is not ready for direct submission until the code/artifact archive is public, the target journal is selected, journal-specific formatting and required declarations are completed, and all authors approve the final text and results.
+- The manuscript is not ready for direct submission until the exact code/artifact revision is archived, the target journal is selected, journal-specific formatting and required declarations are completed, and all authors approve the final text and results.
 - The truthful generative-AI disclosure is retained. It must be checked against the chosen journal's current policy; it was not removed to conceal assistance.
 
 ## Journal fit reviewed 10 December 2026

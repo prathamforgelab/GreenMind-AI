@@ -1,7 +1,8 @@
 # GreenMind-AI submission audit
 
-**Audit date:** 10 December 2026  
-**Working branch:** `pratham/research-reproducibility` (local; not published)  
+**Audit date:** 11 December 2026
+
+**Working branch:** [`pratham/research-reproducibility`](https://github.com/prathamforgelab/GreenMind-AI/tree/pratham/research-reproducibility) (public; mutable)
 **Decision:** improved research draft, not yet ready for direct journal submission.
 
 ## Evidence the manuscript can support
@@ -15,14 +16,14 @@
 
 - Removed an unnecessary forced page break in the Introduction.
 - Removed unused shell assignments from the reproduction listing.
-- Made the data/code statement explicit that the corrective branch is local and unpublished, and that there is no public immutable archive or DOI yet.
+- Updated the data/code statement to point to the public research branch and state that no immutable archive or DOI has yet been created.
 - Kept the generative-AI disclosure accurate. It must be reviewed against the selected venue's policy; concealing assistance by deleting a truthful statement is not an acceptable edit.
 - Updated the author names and affiliation wording as requested, verified four directly relevant cloud provisioning, resource allocation, VM placement, and orchestration references, and left out the supplied 6G overview and optical-network digital-twin paper because they do not closely support this study. Retained the existing trace and forecast-evaluation references because no target venue or reference/page limit has been selected.
 - Rebuilt the PDF and Word versions from the same manuscript source after those changes.
 
 ## Submission blockers and author confirmations
 
-1. Publish the reviewed branch and artifacts at a stable public URL, ideally with an immutable archive/DOI, then update the availability statement. The current working branch has not been pushed.
+1. Create an immutable release/archive or DOI for the reviewed public branch and cite that pinned revision in the availability statement before submission.
 2. Confirm the corresponding author's institutional email and author order/affiliations.
 3. Obtain author-approved statements for contributions, funding, competing interests, ethics/consent (as applicable), acknowledgments, and any required data-use declarations. No such facts were invented in the draft.
 4. Select one journal, apply its current template and declarations, and verify its current Scopus source status and required quartile metric/category.
